@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain
+python-dotenv
+pydantic
+google-genai
+chromadb
+sentence-transformers
+pypdf
+pytest
